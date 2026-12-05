@@ -1,0 +1,15 @@
+# Python environments and cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local database; include only if redistribution is permitted
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+
+# Local generated output (commit final reported outputs if desired)
+*.log
+.DS_Store
