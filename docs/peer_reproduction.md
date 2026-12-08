@@ -24,11 +24,11 @@ https://github.com/abk229/CS599-MSR-Research
 
 | Script | Successful? | Results matched paper? |
 |---|---|---|
-| check_duplicates.py | | |
-| inspect_repository.py | | |
-| selection_bias.py | | |
-| maintenance_analysis.py | | |
-| adjusted_analysis.py | | |
+| check_duplicates.py |yes |yes |
+| inspect_repository.py |yes |yes |
+| selection_bias.py |yes |yes |
+| maintenance_analysis.py |yes |yes |
+| adjusted_analysis.py |yes |yes |
 
 ## Problems Encountered
 N/A
