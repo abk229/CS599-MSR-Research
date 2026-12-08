@@ -35,4 +35,4 @@ N/A
 ## Feedback and Improvements
 N/A
 ## Overall Assessment
-Peer was able to reproduce the results outline in the README with minimal difficulty.
+Peer was able to reproduce the results outlined in the README with minimal difficulty.
