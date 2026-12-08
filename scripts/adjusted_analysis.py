@@ -5,7 +5,15 @@ import pandas as pd
 import statsmodels.api as sm
 from pathlib import Path
 
-DB_PATH = str(DB_PATH)
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+DB_PATH = ROOT / "data" / "agent_skills_sample.db"
+
+if not DB_PATH.exists():
+    raise FileNotFoundError(
+        f"Dataset not found: {DB_PATH}. See data/README.md."
+    )
 
 conn = sqlite3.connect(str(DB_PATH))
 
