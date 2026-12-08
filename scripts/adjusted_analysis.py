@@ -5,8 +5,6 @@ import pandas as pd
 import statsmodels.api as sm
 from pathlib import Path
 
-from pathlib import Path
-
 ROOT = Path(__file__).resolve().parents[1]
 DB_PATH = ROOT / "data" / "agent_skills_sample.db"
 
