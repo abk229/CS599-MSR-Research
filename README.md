@@ -103,10 +103,12 @@ Record the independent group's attempt in `docs/peer_reproduction.md`. Include:
 - errors, ambiguities, and unresolved steps;
 - changes made in response to feedback.
 
-## Fixed version for submission
 
-After validating the package, create a GitHub release or record the exact commit hash. Replace this line with the actual identifier:
+## Release notes
 
-`Submission commit/release: TO BE ADDED AFTER FINAL VALIDATION`
 
-Do not invent or use a moving branch name such as `main` as the fixed identifier.
+GitHub release: v1.0.0
+
+Release URL:
+https://github.com/abk229/CS599-MSR-Research/releases/tag/v1.0.0
+
