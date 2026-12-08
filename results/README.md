@@ -1,3 +1,14 @@
+
 # Results
 
-The supplied scripts currently print outputs to the terminal. Use the redirection commands in the root README to save outputs here. Check the saved outputs against the reported paper tables and values before submission. Do not label an output as final until it has been regenerated using the exact dataset version and scripts in this repository.
+This folder contains the saved outputs from all five analysis scripts.
+
+- `check_duplicates_output.txt`
+- `inspect_repository_output.txt`
+- `selection_bias_output.txt`
+- `maintenance_analysis_output.txt`
+- `adjusted_analysis_output.txt`
+
+The outputs were generated using GitSkills Sample v1.0.0 and checked against the key results reported in the research paper.
+
+To regenerate these files, follow the commands in the root README.
