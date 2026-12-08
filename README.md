@@ -65,6 +65,14 @@ python scripts/maintenance_analysis.py
 python scripts/adjusted_analysis.py
 ```
 
+# Save outputs in the results folder
+python scripts/check_duplicates.py > results/check_duplicates_output.txt
+python scripts/inspect_repository.py > results/inspect_repository_output.txt
+python scripts/selection_bias.py > results/selection_bias_output.txt
+python scripts/maintenance_analysis.py > results/maintenance_analysis_output.txt
+python scripts/adjusted_analysis.py > results/adjusted_analysis_output.txt
+
+
 ## Analysis definitions reflected in the scripts
 
 - Representative records are selected using `dedup_primary = 1`.
@@ -104,11 +112,10 @@ Record the independent group's attempt in `docs/peer_reproduction.md`. Include:
 - changes made in response to feedback.
 
 
-## Release notes
+## Fixed Version for Submission
 
+**Release:** v1.0.0
 
-GitHub release: v1.0.0
-
-Release URL:
+**Release URL:**
 https://github.com/abk229/CS599-MSR-Research/releases/tag/v1.0.0
 
