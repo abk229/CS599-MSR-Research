@@ -75,19 +75,23 @@ python scripts/adjusted_analysis.py
 - The provisional reference date corresponds to the latest recorded commit observed in the analyzed subset; it is not verified as the official dataset collection cutoff.
 - The adjusted model clusters standard errors by `repo_full_name`.
 
-## Reported outputs
 
-The scripts print their results to the terminal. Capture outputs if needed:
+## Validation
 
-```bash
-python scripts/selection_bias.py > results/selection_bias_output.txt
-python scripts/maintenance_analysis.py > results/maintenance_analysis_output.txt
-python scripts/adjusted_analysis.py > results/adjusted_analysis_output.txt
-```
+All five analysis scripts were executed successfully using GitSkills Sample v1.0.0.
 
-The historical `docs/selection_bias_results_earlier_run.txt` is retained as an earlier output. It contains older full-sample figures and should not be treated as the final paper's representative-record results.
+The generated outputs are saved in the `results/` directory:
 
-**Important validation note:** The database was not included with the uploaded scripts, so this package has not yet been executed end-to-end in this environment. Before submission, run all five commands against the exact v1.0.0 database and compare outputs with the paper. In particular, confirm that the final selection-bias output matches the table and paragraph in the paper.
+- `check_duplicates_output.txt`
+- `inspect_repository_output.txt`
+- `selection_bias_output.txt`
+- `maintenance_analysis_output.txt`
+- `adjusted_analysis_output.txt`
+
+The outputs were checked against the reported results in the paper. The key record counts, statistical tests, correlations, and adjusted regression results matched.
+
+The SQLite database is not included in this repository. Users must download the dataset separately and place it in `data/agent_skills_sample.db`.
+
 
 ## Peer reproduction
 
